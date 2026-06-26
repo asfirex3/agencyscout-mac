@@ -74,7 +74,7 @@ export function ABReport() {
       {/* Header */}
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="heading-1">A/B Testing Report</h1>
+          <h1 className="heading-1">A/B Report</h1>
           <p className="text-secondary mt-xs">Campaign performance and results analysis</p>
         </div>
         <div className="flex gap-xs">
